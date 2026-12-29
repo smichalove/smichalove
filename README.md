@@ -9,10 +9,17 @@ Senior Security Engineering TPM Leader & Distributed Systems Architect specializ
 Empirical hardware research connecting lexical prompt architecture, edge energy efficiency, and strictly ranked, offline-auditable AI governance:
 
 - **Repository (`lex-invariant-bench`):** [github.com/smichalove/poets-guide-lex-ai-laws](https://github.com/smichalove/poets-guide-lex-ai-laws)
-- **Paper (CERN / Zenodo DOI):** [doi.org/10.5281/zenodo.25612406](https://doi.org/10.5281/zenodo.25612406)
+- **Academia.edu Profile:** [uga.academia.edu/StevenMichalove](https://uga.academia.edu/StevenMichalove)
 - **8-Min Empirical Origin Story (YouTube):** [The Accidental Discovery: LEX and Human Agency](https://youtu.be/AfLPwhoLtM8)
 - **Precedence Framework (YouTube):** [The LEX Laws of AI: A Poet's Guide to Precedence](https://youtu.be/V-LFcsHFv8c)
 - **X:** [@momentskier](https://x.com/momentskier)
+
+### Published Papers (CERN Zenodo · OpenAlex · Academia.edu)
+
+| The Poet's Guide to High-Entropy Prompt Engineering (2026-12-28) | AI Guardianship: A Declaration of Human Agency (2026-12-24) |
+| :---: | :---: |
+| [![The Poet's Guide to High-Entropy Prompt Engineering — Steven Michalove — CERN Zenodo 10.5281/zenodo.25726812](https://raw.githubusercontent.com/smichalove/poets-guide-lex-ai-laws/main/assets/lex_teaching_paper_cover_25726812.jpg)](https://zenodo.org/records/25726812) | [![AI Guardianship: A Declaration of Human Agency — Steven Michalove — CERN Zenodo 10.5281/zenodo.25612406](https://raw.githubusercontent.com/smichalove/poets-guide-lex-ai-laws/main/assets/ai_guardianship_cover_25612406.jpg)](https://zenodo.org/records/25612406) |
+| [CERN Zenodo (`10.5281/zenodo.25726812`)](https://zenodo.org/records/25726812) · [DOI](https://doi.org/10.5281/zenodo.25726812)<br>[OpenAlex](https://openalex.org/W7254887351) · [Academia.edu](https://www.academia.edu/185100654/The_Poets_Guide_to_High_Entropy_Prompt_Engineering_Syntagmatic_Adjacency_Invariance_Signal_Density_Compaction_Bare_Metal_Energy_Economics_and_Publish_Subscribe_Governance_Across_1_035_Production_AI_Prompts) | [CERN Zenodo (`10.5281/zenodo.25612406`)](https://zenodo.org/records/25612406) · [DOI](https://doi.org/10.5281/zenodo.25612406)<br>[OpenAlex](https://openalex.org/W7254786528) · [Academia.edu](https://www.academia.edu/184818553/AI_Guardianship_A_Declaration_of_Human_Agency_LEX_Paper) |
 
 ### Key Measured Results (Local Silicon & Physical Watt Meter)
 - **+43.9% Parsing Accuracy:** Front-loading high-entropy domain vocabulary and preserving 35% KV headroom across 316,000+ degraded 19th-century cursive land deeds.
